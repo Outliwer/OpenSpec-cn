@@ -112,6 +112,11 @@ openspec-cn init
 
 现在告诉你的 AI：`/opsx:new <你想要实现的功能>`
 
+或者如果你想先让 AI 提出方案：`/opsx:propose <你想要构建的东西>`
+
+> [!NOTE]
+> 如果你想要使用扩展工作流（`/opsx:new`、`/opsx:continue`、`/opsx:ff`、`/opsx:verify`、`/opsx:sync`、`/opsx:bulk-archive`、`/opsx:onboard`），请先通过 `openspec config profile` 选择配置，然后运行 `openspec update` 应用。
+
 > [!NOTE]
 > 不确定你的工具是否受支持？[查看完整列表](docs/supported-tools.md) – 我们支持 20+ 工具，并仍在持续增长。
 >
